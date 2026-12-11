@@ -3,11 +3,11 @@
     padding: 0;
     box-sizing: border-box;
 }
-body{
-    background-image: url("background.png");
-    background-size: cover;
+body{    
+    background-image: url(background.png);
+    background-repeat: no-repeat;
     background-position: center;
-    background-attachment: fixed;
+    background-size: cover;
     font-family: Arial, sans-serif;
     color: #000000;
     min-height: 100vh;
@@ -15,6 +15,68 @@ body{
     text-align: center;
     justify-content: center;
     align-items: center;
+}
+.clouds {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.cloud {
+    position: absolute;
+    height: auto;
+}
+
+.cloud1 {
+    width: 70%;
+    bottom: -90px;
+    left: -250px;
+}
+.cloud2{
+    width: 50%;
+    bottom: -90px;
+    left: 350px;
+}
+.cloud3{
+    z-index: -2;
+    width: 68%;
+    bottom: -90px;
+    right: -340px;
+}
+.cloud4{
+    width: 60%;
+    top: 40px;
+    left: 350px;
+}
+.cloud5{
+    transform: rotate(3deg);
+    z-index: -2;
+    width: 68%;
+    top: 520px;
+    left: 150px;
+}
+.cloud6{
+    width: 26%;
+    top: 300px;
+    left: 20px;
+}
+.cloud7{
+    z-index: -1;
+    width: 30%;
+    top: 5px;
+    right: -10px;
+}
+.cloud8{
+    z-index: -3;
+    width: 50%;
+    top: 580px;
+    right: 10px;
+}
+.cloud9{
+    width: 30%;
+    top: 50px;
+    left: 20px;
 }
 .container{
     width: 100%;
@@ -30,27 +92,127 @@ h1{
     align-items: flex-start;
     font-size: 80px;
     font-family: fantasy;
-    color: #f87613af;
+    color: #f1efed;
 }
 h1 span{
-    color: #f87613af;
+    color: #f9f9f9;
 }
 header p{
-    color: #b2a37e;
-    margin-top: 9px;
+    color: #3f3a2f;
+    margin-top: 4px;
 }
 .input-area{
     width: 100%;
     max-width: 650px;
-    padding:65px 15px;
+    padding:75px 25px;
     display: flex;
     gap: 10px;
     margin-bottom: 35px;
     text-align: center;
     justify-content: center;
     align-items: center;
-    background-image: url(input.png);
-    background-size: 65% 95%;
+    background-image: url(input9.png);
+    background-size: 105% 125%;
     background-repeat: no-repeat;
     background-position: center;
+}
+input{
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #e5e3ee;
+    border-radius: 20px;
+    background: rgba(255, 230, 192, 0.759);
+    outline: none;
+    font-size: 14px;
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 10%;
+}
+input:focus{
+    border-color: #d98810;
+}
+button{
+    cursor: pointer;
+    border: none;
+    font-size: 15px;
+}
+.input-area button{
+    padding: 12px 12px;
+    border-radius: 15px;
+    background: #f07518;
+    color: white;
+    font-weight: bold;
+}
+.input-area button:hover{
+    background: #f6f5f460;
+}
+.task-section{
+    background: rgba(254, 175, 3, 0.526);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 35px #ecb00aa3;
+}
+.section-heading{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.section-heading h2{
+    font-size: 19px;
+}
+#remaining{
+    font-size: 16px;
+    color: #ffffffc8;
+}
+.filters{
+    display: flex;
+    gap: 8px;
+    margin: 22px 0;
+    border-bottom: 1px solid #f0eff5;
+    padding-bottom: 13px;
+}
+.filter{
+    padding: 8px 13px;
+    background: transparent;
+    color: #00000083;
+    border-radius: 7px;
+}
+.filter.active{
+    background: #f0efff;
+    color: #7163df;
+    font-weight: bold;
+}
+#taskList{
+    list-style: none;
+}
+.task{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px solid #f1f0f5;
+}
+.task input{
+    flex: none;
+    width: 17px;
+    height: 17px;
+    accent-color: #7669e9;
+    cursor: pointer;
+}
+.task span{
+    flex: 1;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+.task.done span{
+    text-decoration: line-through;
+    color: #aaa9b5;
+}
+.delete{
+    background: transparent;
+    color: #aaa;
+    font-size: 20px;
+}
+.delete:hover{
+    color: #e35c70;
 }
