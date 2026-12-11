@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Tasks</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <main class="container">
+            <header>
+                <h1>My Tasks<span>.</span></h1>
+                <p>Make your today productive.</p>
+            </header>
+
+            <section class="input-area">
+                <input id="taskInput" type="text" placeholder="Add a new task...">
+                <button onclick="addTask()">+ Add</button>
+            </section>
+            <section class="task-section">
+                <div class="section-heading">
+                    <h2>Your Tasks</h2>
+                    <span id="remaining">0 tasks left</span>
+                </div>
+                <div class="filters">
+                    <button class="filter active" onclick="setFilter('all', this)">ALL</button>
+                    <button class="filter" onclick="setFilter('active', this)">Active</button>
+                    <button class="filter" onclick="setFilter(completed, this)">Completed</button>
+                </div>
+                <ul id="taskList"></ul>
+                <div id="emptyState">
+                    <div class="empty-icon">*</div>
+                    <h3>Nothing here yet!</h3>
+                    <p>Add a task to get started.</p>
+                </div>
+            </section>
+            <footer>Small steps. Big achievements.</footer>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>
